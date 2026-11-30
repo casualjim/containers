@@ -27,7 +27,7 @@ variable "BUILD_NUMBER" {
 }
 
 variable "LADYBUG_VERSION" {
-  default = "v0.23.0"
+  default = "v0.23.1"
 }
 
 variable "UMBER_VERSION" {
