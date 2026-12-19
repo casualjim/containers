@@ -15,7 +15,7 @@ variable "RUST_VERSION" {
 }
 
 variable "BUN_VERSION" {
-  default = "1.4.5"
+  default = "1.5.0"
 }
 
 variable "TAG" {
