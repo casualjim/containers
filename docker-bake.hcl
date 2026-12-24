@@ -27,7 +27,7 @@ variable "BUILD_NUMBER" {
 }
 
 variable "LADYBUG_VERSION" {
-  default = "v0.24.0"
+  default = "v0.24.1"
 }
 
 variable "UMBER_VERSION" {
@@ -35,7 +35,7 @@ variable "UMBER_VERSION" {
 }
 
 variable "PG_SEARCH_VERSION" {
-  default = "0.28.3"
+  default = "0.28.4"
 }
 
 
